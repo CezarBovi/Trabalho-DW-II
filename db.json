@@ -1,0 +1,52 @@
+{
+  "produtos": [
+    {
+      "id": "1",
+      "nome": "Notebook Gamer",
+      "preco": 5500,
+      "categoria": "Eletrônicos"
+    },
+    {
+      "id": "2",
+      "nome": "Smartphone Avançado",
+      "preco": 3200,
+      "categoria": "Eletrônicos"
+    },
+    {
+      "id": "3",
+      "nome": "Fone de Ouvido Bluetooth",
+      "preco": 450,
+      "categoria": "Acessórios"
+    },
+    {
+      "id": "8fd4",
+      "nome": "JP",
+      "preco": 0,
+      "categoria": "Geral"
+    },
+    {
+      "id": "9507",
+      "nome": "jp",
+      "preco": 0,
+      "categoria": "Geral"
+    },
+    {
+      "id": "1ea0",
+      "nome": "meu oau 65",
+      "preco": 0,
+      "categoria": "Geral"
+    },
+    {
+      "id": "ee26",
+      "nome": "asdas",
+      "preco": 0,
+      "categoria": "Geral"
+    },
+    {
+      "id": "eebb",
+      "nome": "meu caralho voador ",
+      "preco": 0,
+      "categoria": "Geral"
+    }
+  ]
+}
